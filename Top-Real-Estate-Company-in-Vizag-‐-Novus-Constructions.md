@@ -1,0 +1,2 @@
+Novus Construction is one of the top real estate company in Gajuwaka, Vizag. We provide various real estate services, such as residential and commercial property development in Visakhapatnam. Every successful project is a by-product of our hard work and determination, gained through the trust and satisfaction of our customers. Connect with Novus Homes, visit us here https://novushomes.in/ or Contact us +91 8881 9991 63
+
